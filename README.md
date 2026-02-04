@@ -192,7 +192,6 @@ Returns the same transaction ID and status as the original request.
 - TypeScript strict mode enabled
 - ESLint configured to prevent `any` usage
 - Prettier for code formatting
-- Git hooks for pre-commit linting (optional)
 
 ## Submission
 
