@@ -1,11 +1,15 @@
 {
     "development": {
-        "url": "postgresql://localhost:5432/interest_db",
+        "username": "postgres",
+        "password": null,
+        "database": "interest_db",
+        "host": "127.0.0.1",
+        "port": 3306,
         "dialect": "postgres"
     },
     "test": {
-        "url": "postgresql://localhost:5432/interest_db_test",
-        "dialect": "postgres"
+        "dialect": "sqlite",
+        "storage": ":memory:"
     },
     "production": {
         "use_env_variable": "DATABASE_URL",
