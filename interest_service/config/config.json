@@ -1,0 +1,14 @@
+{
+    "development": {
+        "url": "postgresql://localhost:5432/interest_db",
+        "dialect": "postgres"
+    },
+    "test": {
+        "url": "postgresql://localhost:5432/interest_db_test",
+        "dialect": "postgres"
+    },
+    "production": {
+        "use_env_variable": "DATABASE_URL",
+        "dialect": "postgres"
+    }
+}
