@@ -11,9 +11,3 @@ coverage/
 .DS_Store
 .vscode/
 .idea/
-
-# Interview answers - do not commit
-interview_answers.md
-interview_answers.txt
-interview_answers.docx
-interview_answers.pdf
